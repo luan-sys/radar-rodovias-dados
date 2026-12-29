@@ -167,3 +167,4 @@
 {"uf": "MG", "rod": "BR-267", "km": "130", "loc": "Juiz de Fora", "mot": "Erosão pela chuva, em pare e siga desde 11/12; confirmar situação", "st": "A CONFIRMAR", "mun": "Juiz de Fora", "org": "PRF, via O Tempo", "dt": "23/12", "url": "https://www.otempo.com.br/cidades/2026/12/23/vai-viajar-no-natal-e-reveillon-confira-onde-tem-obras-e-interdicoes-em-rodovias-de-minas", "conf": "via"}
 ]
 });document.body.appendChild(s)})();
+
